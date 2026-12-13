@@ -16,9 +16,11 @@ We take security seriously at AITSYS. Attempts to flood or overload our systems,
 
 By contributing to this project, you agree to abide by this Security Policy and understand that violations may result in enforcement actions, including bans or removal from the community.
 
-## AI Policy
+## AI-assisted vulnerability reports
 
-We do not grant any permission to use AI tooling to find possible vulnerabilities on our infrastructure. If this rule is broken we will take legal actions.
+We don’t accept vulnerability findings discovered by AI tools, even if a person verifies them afterward. This applies to our source code, released packages, and hosted services. Using AI to translate or edit a report you researched yourself is fine.
+
+We may close reports that don’t meet this policy. If a report points to a real bug, we may still fix it through our normal development process.
 
 ## Bug Bounty
 
